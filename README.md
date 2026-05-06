@@ -6,6 +6,14 @@ Dual Link is a compact device that adds redundancy to your radio control system.
 
 Developed, assembled, and tested in [Christchurch, New Zealand ](https://www.google.co.nz/maps/place/Christchurch+New+Zealand) by Connor Benton.
 
+## FEATURES
+
+ - Seamless failover and switching between two independent radio inputs.
+ - Instant recovery on radio reconnection of either radio input.
+ - All three 5V pads are connected, allowing Dual Link to sit inline between the upstream radio and downstream ESC without requiring a secondary power source.
+
+ 
+
 ## SPECIFICATIONS
 
 - **Dimensions:** 12x16x3 mm
